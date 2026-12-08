@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.c text eol=lf
+*.cc text eol=lf
+*.h text eol=lf
+*.config text eol=lf
+*.service text eol=lf
+overlay/usr/sbin/abctl text eol=lf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.jpg binary
+*.png binary

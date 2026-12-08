@@ -1,0 +1,16 @@
+# Prebuilt images & archives (distributed via GitHub Releases)
+output/
+backup/
+*.img
+*.raw.img
+*.tar.gz
+*.bin
+
+# Personal SSH keys
+overlay/usr/comma/setup_keys
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

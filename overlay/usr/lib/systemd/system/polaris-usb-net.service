@@ -1,0 +1,12 @@
+[Unit]
+Description=Configure static IP on USB NCM gadget (polaris)
+After=adb-param-watcher.service adbd.service
+Wants=adb-param-watcher.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/comma/polaris_usb_net.sh
+
+[Install]
+WantedBy=multi-user.target

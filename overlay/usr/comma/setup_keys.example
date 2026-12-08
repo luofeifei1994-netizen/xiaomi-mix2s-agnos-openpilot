@@ -1,0 +1,4 @@
+# Copy this file to `setup_keys` and paste your SSH public key(s) (one per line)
+# before running `scripts/build_rootfs.sh` so ADB/SSH bringup access works out of the box.
+# Example:
+# ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAI... user@host
